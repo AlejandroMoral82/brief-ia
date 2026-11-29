@@ -1,0 +1,105 @@
+{
+ "generado_en": "2026-11-29T12:52:46.229086+00:00",
+ "modo": "normal",
+ "fuentes_fallidas": [
+  "Import AI: HTTPError"
+ ],
+ "candidatos": 6,
+ "destacados": 3,
+ "items": [
+  {
+   "id": "765ab0a36bed52be",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "titulo": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-11-28T14:00:00+00:00",
+   "resumen": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "5dcff0e9fbf6b14e",
+   "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+   "titulo": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-11-29T05:22:39+00:00",
+   "resumen": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared first on MarkTechPost .",
+   "categoria": "modelos",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/25b6.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "8b6b82f76dc9d661",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "titulo": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "fuente": "Simon Willison",
+   "publicado": "2026-11-28T17:45:40+00:00",
+   "resumen": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them witho",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "73f44d865de34c8b",
+   "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "titulo": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "fuente": "The Verge AI",
+   "publicado": "2026-11-28T18:54:58+00:00",
+   "resumen": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "82207b12919d663e",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "titulo": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-11-28T20:45:00+00:00",
+   "resumen": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "categoria": "industria",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "5abb7c7837008dae",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "titulo": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-11-28T17:46:47+00:00",
+   "resumen": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "categoria": "industria",
+   "posicion": 4,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  }
+ ],
+ "comprobado_en": "2026-11-29T12:52:46.229086+00:00",
+ "pasadas": [
+  {
+   "hora": "2026-11-29T12:52:46.229086+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  }
+ ]
+}
