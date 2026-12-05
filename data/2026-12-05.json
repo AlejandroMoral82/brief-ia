@@ -1,0 +1,175 @@
+{
+ "generado_en": "2026-12-05T12:51:33.872446+00:00",
+ "modo": "normal",
+ "fuentes_fallidas": [
+  "Import AI: HTTPError"
+ ],
+ "candidatos": 11,
+ "destacados": 5,
+ "items": [
+  {
+   "id": "3d3fa7c7b04e0866",
+   "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "titulo": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-04T23:34:10+00:00",
+   "resumen": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags:",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "dd93532d58c7c6c8",
+   "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+   "titulo": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "fuente": "Latent Space",
+   "publicado": "2026-12-04T19:48:56+00:00",
+   "resumen": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://i.ytimg.com/vi/KpqDOP3YoTo/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "9b3b06ec472981d9",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+   "titulo": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+   "fuente": "Latent Space",
+   "publicado": "2026-12-05T02:53:58+00:00",
+   "resumen": "December 4, 2026 — Is this loss?",
+   "categoria": "investigacion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,width=1024,quality=80,onerror=redirect/uploads/asset/file/684f6e85-b5bf-444f-983b-05c7bbc70748/HYt8flGa8AAaHvI.jpeg?t=1796424776",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "eb725a415862e742",
+   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "titulo": "Quoting Lawrence Lessig",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-05T06:14:18+00:00",
+   "resumen": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start sha",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "bc43c86f307822df",
+   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "titulo": "Ars Live: How to make sure AI benefits society",
+   "fuente": "Ars Technica AI",
+   "publicado": "2026-12-04T19:48:39+00:00",
+   "resumen": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "categoria": "opinion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "94ed6855d64a8d10",
+   "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "titulo": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-04T23:54:46+00:00",
+   "resumen": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-li",
+   "categoria": "herramientas",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "a37aed59ac67f88c",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "titulo": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-04T21:02:42+00:00",
+   "resumen": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "dde2fffd59d46fa3",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "titulo": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-05T00:14:47+00:00",
+   "resumen": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "categoria": "industria",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "0e8759300aa8b9e3",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "titulo": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-04T22:07:35+00:00",
+   "resumen": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "categoria": "industria",
+   "posicion": 4,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "b60826091ad0e17e",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "titulo": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-05T01:29:08+00:00",
+   "resumen": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "categoria": "industria",
+   "posicion": 5,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "d11da8cbbe9cb677",
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "titulo": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "fuente": "Ars Technica AI",
+   "publicado": "2026-12-04T20:37:49+00:00",
+   "resumen": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+   "categoria": "industria",
+   "posicion": 6,
+   "destacado": false,
+   "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
+   "texto_disponible": false,
+   "sin_fecha": false
+  }
+ ],
+ "comprobado_en": "2026-12-05T12:51:33.872446+00:00",
+ "pasadas": [
+  {
+   "hora": "2026-12-05T12:51:33.872446+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  }
+ ]
+}
