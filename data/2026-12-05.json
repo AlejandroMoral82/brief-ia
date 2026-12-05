@@ -1,12 +1,96 @@
 {
- "generado_en": "2026-12-05T12:51:33.872446+00:00",
+ "generado_en": "2026-12-05T19:10:39.625657+00:00",
  "modo": "normal",
  "fuentes_fallidas": [
   "Import AI: HTTPError"
  ],
- "candidatos": 11,
- "destacados": 5,
+ "candidatos": 17,
+ "destacados": 9,
  "items": [
+  {
+   "id": "819f28e69b8a52d5",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "titulo": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "fuente": "OpenAI News",
+   "publicado": "2026-12-05T09:00:00+00:00",
+   "resumen": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "7be27e7fec9aa576",
+   "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+   "titulo": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-05T15:18:20+00:00",
+   "resumen": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on MarkTechPost .",
+   "categoria": "investigacion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-7-scaled.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "84099a80f39a3bf6",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "titulo": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-05T15:00:00+00:00",
+   "resumen": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "eae8be8904435bdd",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "titulo": "Quoting Joint statement from OpenAI and Anthropic",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-05T18:13:53+00:00",
+   "resumen": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math princ",
+   "categoria": "opinion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "ad0bab3d154fde9c",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "titulo": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-05T18:51:03+00:00",
+   "resumen": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "8925283b2a21f1ae",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "titulo": "Jensen Huang does not recall",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-05T16:45:11+00:00",
+   "resumen": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "categoria": "industria",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
   {
    "id": "3d3fa7c7b04e0866",
    "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
@@ -162,10 +246,17 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-05T12:51:33.872446+00:00",
+ "comprobado_en": "2026-12-05T19:10:39.625657+00:00",
  "pasadas": [
   {
    "hora": "2026-12-05T12:51:33.872446+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  },
+  {
+   "hora": "2026-12-05T19:10:39.625657+00:00",
    "modo": "normal",
    "fuentes_fallidas": [
     "Import AI: HTTPError"
