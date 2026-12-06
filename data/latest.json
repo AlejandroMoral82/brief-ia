@@ -1,12 +1,54 @@
 {
- "generado_en": "2026-12-06T12:49:30.447074+00:00",
- "modo": "normal",
+ "generado_en": "2026-12-06T19:08:14.160221+00:00",
+ "modo": "degradado",
  "fuentes_fallidas": [
   "Import AI: HTTPError"
  ],
- "candidatos": 8,
- "destacados": 6,
+ "candidatos": 11,
+ "destacados": 9,
  "items": [
+  {
+   "id": "e6b718ed38596bed",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "titulo": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-06T16:32:36+00:00",
+   "resumen": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "59c6f2f7c7dfd345",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "titulo": "YouTube is demonetizing AI music",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-06T16:21:15+00:00",
+   "resumen": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "8a4c2c3e6052506e",
+   "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+   "titulo": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+   "fuente": "Latent Space",
+   "publicado": "2026-12-06T05:37:01+00:00",
+   "resumen": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+   "categoria": "industria",
+   "posicion": 3,
+   "destacado": true,
+   "imagen": "https://i.ytimg.com/vi/w-qJVSKI0zk/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
   {
    "id": "3472e9852ecd16f2",
    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
@@ -120,11 +162,18 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-06T12:49:30.447074+00:00",
+ "comprobado_en": "2026-12-06T19:08:14.160221+00:00",
  "pasadas": [
   {
    "hora": "2026-12-06T12:49:30.447074+00:00",
    "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  },
+  {
+   "hora": "2026-12-06T19:08:14.160221+00:00",
+   "modo": "degradado",
    "fuentes_fallidas": [
     "Import AI: HTTPError"
    ]
