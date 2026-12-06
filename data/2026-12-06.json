@@ -1,0 +1,133 @@
+{
+ "generado_en": "2026-12-06T12:49:30.447074+00:00",
+ "modo": "normal",
+ "fuentes_fallidas": [
+  "Import AI: HTTPError"
+ ],
+ "candidatos": 8,
+ "destacados": 6,
+ "items": [
+  {
+   "id": "3472e9852ecd16f2",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "titulo": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-05T23:57:34+00:00",
+   "resumen": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with Gi",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://static.simonwillison.net/static/2026/datasette-advent.webp",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "78c9d60c21dd67d7",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "titulo": "datasette-llm 0.2a0",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-05T23:12:52+00:00",
+   "resumen": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin th",
+   "categoria": "herramientas",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "03ab832ce1952ba7",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "titulo": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-05T20:22:40+00:00",
+   "resumen": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "90482f39a38342da",
+   "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+   "titulo": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+   "fuente": "Latent Space",
+   "publicado": "2026-12-06T05:37:01+00:00",
+   "resumen": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+   "categoria": "investigacion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/a0f14566-21a5-4cb4-9c1e-7103f775e802/cover.jpg?t=1796535913",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "aa094c6772274c77",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "titulo": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-05T19:49:32+00:00",
+   "resumen": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+   "categoria": "investigacion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "5c3852cc5b60ea1e",
+   "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+   "titulo": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-06T04:15:25+00:00",
+   "resumen": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared first on MarkTechPost .",
+   "categoria": "modelos",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-8-scaled.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "041cd0e431e32eb6",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "titulo": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2026-12-05T21:20:56+00:00",
+   "resumen": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 188 # Comments: 76",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "f9c8f6bb2c9b4463",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "titulo": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-05T22:46:47+00:00",
+   "resumen": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+   "categoria": "industria",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": false,
+   "sin_fecha": false
+  }
+ ],
+ "comprobado_en": "2026-12-06T12:49:30.447074+00:00",
+ "pasadas": [
+  {
+   "hora": "2026-12-06T12:49:30.447074+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  }
+ ]
+}
