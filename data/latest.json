@@ -1,10 +1,110 @@
 {
- "generado_en": "2026-12-12T04:01:59.041161+00:00",
+ "generado_en": "2026-12-12T19:12:11.123923+00:00",
  "modo": "normal",
- "fuentes_fallidas": [],
- "candidatos": 8,
- "destacados": 5,
+ "fuentes_fallidas": [
+  "Import AI: HTTPError"
+ ],
+ "candidatos": 15,
+ "destacados": 11,
  "items": [
+  {
+   "id": "2f46df91b6db5113",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "titulo": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-12T18:00:00+00:00",
+   "resumen": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "736ec04c41408deb",
+   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+   "titulo": "How US and Chinese LLMs Build on Each Other",
+   "fuente": "Sebastian Raschka",
+   "publicado": "2026-12-12T12:21:28+00:00",
+   "resumen": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+   "categoria": "investigacion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://substack-post-media.s3.amazonaws.com/public/images/aa27c7c6-4692-4726-89af-2e7b01c74f43_2912x1632.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "d59d804c32f9a513",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "titulo": "Search smuggling: AI rigs its research to prove its point",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2026-12-12T06:09:21+00:00",
+   "resumen": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 575 # Comments: 162",
+   "categoria": "investigacion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "646aecf298c59bc7",
+   "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "titulo": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "fuente": "Latent Space",
+   "publicado": "2026-12-12T04:30:34+00:00",
+   "resumen": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+   "categoria": "modelos",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/f990fd5a-ec74-44f2-901b-c5703160c048/image.png?t=1797049371",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "be3cd8a1227feda5",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "titulo": "OpenAI’s new water and power numbers are missing the big picture",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-12T17:24:57+00:00",
+   "resumen": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "c4d283eb67132a0e",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "titulo": "AI fan films have none of their low-budget predecessors’ human charm",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-12T12:00:00+00:00",
+   "resumen": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+   "categoria": "opinion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "77edadc1211cf3ff",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "titulo": "OpenAI reportedly sees major revenue slowdown",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-12T17:27:55+00:00",
+   "resumen": "OpenAI reportedly missed most of its revenue targets in November.",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
   {
    "id": "9d66665f419c7889",
    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
@@ -118,12 +218,19 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-12T04:01:59.041161+00:00",
+ "comprobado_en": "2026-12-12T19:12:11.123923+00:00",
  "pasadas": [
   {
    "hora": "2026-12-12T04:01:59.041161+00:00",
    "modo": "normal",
    "fuentes_fallidas": []
+  },
+  {
+   "hora": "2026-12-12T19:12:11.123923+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
   }
  ]
 }
