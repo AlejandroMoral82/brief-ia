@@ -1,0 +1,77 @@
+{
+ "generado_en": "2026-12-13T02:40:11.553250+00:00",
+ "modo": "normal",
+ "fuentes_fallidas": [
+  "Import AI: HTTPError"
+ ],
+ "candidatos": 4,
+ "destacados": 4,
+ "items": [
+  {
+   "id": "3f095e39711bff80",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "titulo": "datasette-auth-atproto 0.1",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-12T23:35:39+00:00",
+   "resumen": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that t",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "ebe3f0e51b869142",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "titulo": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-12T23:54:53+00:00",
+   "resumen": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documen",
+   "categoria": "herramientas",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://img.youtube.com/vi/f6HoRQdFVXw/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "1092c7a737a34361",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "titulo": "Google may have paused its work with data labeling startup Mercor",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-12T20:50:56+00:00",
+   "resumen": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "1221b6ac423178de",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "titulo": "Researchers derailed AI cyberattacks with video games",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-12T19:13:02+00:00",
+   "resumen": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+   "categoria": "investigacion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  }
+ ],
+ "comprobado_en": "2026-12-13T02:40:11.553250+00:00",
+ "pasadas": [
+  {
+   "hora": "2026-12-13T02:40:11.553250+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  }
+ ]
+}
