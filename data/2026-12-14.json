@@ -1,0 +1,79 @@
+{
+ "generado_en": "2026-12-14T02:23:40.949911+00:00",
+ "modo": "normal",
+ "fuentes_fallidas": [
+  "Import AI: HTTPError",
+  "Hacker News - IA (150+ puntos): HTTPError"
+ ],
+ "candidatos": 4,
+ "destacados": 3,
+ "items": [
+  {
+   "id": "01e948f56401a282",
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "titulo": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-13T23:45:15+00:00",
+   "resumen": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syn",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://img.youtube.com/vi/jvSoHC_Phfg/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "602f3ea3b04b6803",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "titulo": "Claude users’ biggest request is AI safety",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-13T19:33:17+00:00",
+   "resumen": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "ae819e39d3f5f3a2",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "titulo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-13T22:16:51+00:00",
+   "resumen": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iO",
+   "categoria": "modelos",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://static.simonwillison.net/static/2026/triptych.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "8f5741f38e620522",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "titulo": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-13T21:51:05+00:00",
+   "resumen": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  }
+ ],
+ "comprobado_en": "2026-12-14T02:23:40.949911+00:00",
+ "pasadas": [
+  {
+   "hora": "2026-12-14T02:23:40.949911+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError",
+    "Hacker News - IA (150+ puntos): HTTPError"
+   ]
+  }
+ ]
+}
