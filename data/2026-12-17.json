@@ -1,12 +1,164 @@
 {
- "generado_en": "2026-12-17T10:44:05.112307+00:00",
+ "generado_en": "2026-12-17T17:09:19.717708+00:00",
  "modo": "normal",
- "fuentes_fallidas": [
-  "Import AI: HTTPError"
- ],
- "candidatos": 20,
- "destacados": 8,
+ "fuentes_fallidas": [],
+ "candidatos": 31,
+ "destacados": 15,
  "items": [
+  {
+   "id": "e7c35f168eebdb6c",
+   "url": "https://latent.space/p/langchain-agents/",
+   "titulo": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "fuente": "Latent Space",
+   "publicado": "2026-12-17T14:07:52+00:00",
+   "resumen": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://i.ytimg.com/vi/SX1e13JPYvA/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "beea060f09140f09",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "titulo": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-17T13:30:00+00:00",
+   "resumen": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "824bc9422260b81c",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "titulo": "SmolSwarm: learning to collaborate through self-distillation",
+   "fuente": "Hugging Face Blog",
+   "publicado": "2026-12-17T00:00:00+00:00",
+   "resumen": "",
+   "categoria": "investigacion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "2521eacaea280db2",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "titulo": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "fuente": "Hugging Face Blog",
+   "publicado": "2026-12-17T00:00:00+00:00",
+   "resumen": "",
+   "categoria": "investigacion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "747d94317bcda00b",
+   "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+   "titulo": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-17T14:14:33+00:00",
+   "resumen": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context. […] The post Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model appeared first on MarkTechPost .",
+   "categoria": "modelos",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-6-scaled.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "7b26482e401240b5",
+   "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+   "titulo": "Top 5 AI Software Development Trends of 2026",
+   "fuente": "Latent Space",
+   "publicado": "2026-12-17T15:00:00+00:00",
+   "resumen": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/0aaeeacc-a535-4074-b8a6-1bf04525652d/feature-image-dev-trends26.png?t=1797454074",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "82b4cc9627bfeb53",
+   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+   "titulo": "Open models had a moment this year: Here's what you need to know about them.",
+   "fuente": "Ars Technica AI",
+   "publicado": "2026-12-17T12:00:05+00:00",
+   "resumen": "Experts explain why open models don’t work quite like open source software.",
+   "categoria": "opinion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "fbd471c91c49638b",
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "titulo": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-17T17:00:00+00:00",
+   "resumen": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "5537250a4071b8bb",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "titulo": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-17T15:21:16+00:00",
+   "resumen": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+   "categoria": "industria",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "837108cf9ff089ce",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "titulo": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-17T14:30:22+00:00",
+   "resumen": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+   "categoria": "industria",
+   "posicion": 4,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "0fefa541990cf9bd",
+   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "titulo": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-17T15:00:00+00:00",
+   "resumen": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
+   "categoria": "opinion",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
   {
    "id": "89b84e528391e1e3",
    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
@@ -288,7 +440,7 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-17T10:44:05.112307+00:00",
+ "comprobado_en": "2026-12-17T17:09:19.717708+00:00",
  "pasadas": [
   {
    "hora": "2026-12-17T10:44:05.112307+00:00",
@@ -296,6 +448,11 @@
    "fuentes_fallidas": [
     "Import AI: HTTPError"
    ]
+  },
+  {
+   "hora": "2026-12-17T17:09:19.717708+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": []
   }
  ]
 }
