@@ -1,12 +1,138 @@
 {
- "generado_en": "2026-12-18T10:15:12.203499+00:00",
+ "generado_en": "2026-12-18T16:40:07.990168+00:00",
  "modo": "normal",
  "fuentes_fallidas": [
   "Import AI: HTTPError"
  ],
- "candidatos": 30,
- "destacados": 11,
+ "candidatos": 39,
+ "destacados": 20,
  "items": [
+  {
+   "id": "2bce7c1a02278a90",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "titulo": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "fuente": "Hugging Face Blog",
+   "publicado": "2026-12-18T00:00:00+00:00",
+   "resumen": "",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "49d4de9caf16240a",
+   "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+   "titulo": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-18T11:58:44+00:00",
+   "resumen": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs. The post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost .",
+   "categoria": "herramientas",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-2-2-scaled.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "2d01740fb775e6fe",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "titulo": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-18T13:00:03+00:00",
+   "resumen": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "49167c4c1b3f201d",
+   "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+   "titulo": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-18T14:43:28+00:00",
+   "resumen": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model appeared first on MarkTechPost .",
+   "categoria": "investigacion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-3-1-scaled.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "3aeade938fbaf241",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
+   "fuente": "OpenAI News",
+   "publicado": "2026-12-18T08:00:00+00:00",
+   "resumen": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "categoria": "modelos",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "a733323c217d5fdd",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "titulo": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
+   "fuente": "Ars Technica AI",
+   "publicado": "2026-12-18T16:33:45+00:00",
+   "resumen": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+   "categoria": "modelos",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "2eef5e54d0f9770d",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "titulo": "OpenAI adds live video chat to ChatGPT",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-18T16:00:00+00:00",
+   "resumen": "The feature is powered by a new model called GPT-Live-1.2",
+   "categoria": "modelos",
+   "posicion": 3,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "d7ed07e784d4c4f7",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "titulo": "Lies, Damned Lies, and AI Benchmarks",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2026-12-18T08:44:07+00:00",
+   "resumen": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 311 # Comments: 130",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "929df29e527f399f",
+   "url": "https://latent.space/p/atlassian/",
+   "titulo": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+   "fuente": "Latent Space",
+   "publicado": "2026-12-18T15:00:00+00:00",
+   "resumen": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+   "categoria": "opinion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://i.ytimg.com/vi/5AC_gIAjrtg/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
   {
    "id": "826ff95d406e8277",
    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -428,10 +554,17 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-18T10:15:12.203499+00:00",
+ "comprobado_en": "2026-12-18T16:40:07.990168+00:00",
  "pasadas": [
   {
    "hora": "2026-12-18T10:15:12.203499+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  },
+  {
+   "hora": "2026-12-18T16:40:07.990168+00:00",
    "modo": "normal",
    "fuentes_fallidas": [
     "Import AI: HTTPError"
