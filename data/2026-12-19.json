@@ -1,13 +1,83 @@
 {
- "generado_en": "2026-12-19T09:49:29.408710+00:00",
+ "generado_en": "2026-12-19T15:45:21.529571+00:00",
  "modo": "normal",
  "fuentes_fallidas": [
   "Import AI: HTTPError",
-  "Hacker News - IA (150+ puntos): ConnectTimeout"
+  "Hacker News - IA (150+ puntos): ReadTimeout"
  ],
- "candidatos": 19,
- "destacados": 9,
+ "candidatos": 24,
+ "destacados": 13,
  "items": [
+  {
+   "id": "62ac0a4ffafce5f9",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "titulo": "The year AI got better, and the backlash got worse",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-19T15:00:00+00:00",
+   "resumen": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "2c0895affed9b139",
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "titulo": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "fuente": "Sebastian Raschka",
+   "publicado": "2026-12-19T12:51:30+00:00",
+   "resumen": "December 2026 LLM Research Roundup",
+   "categoria": "investigacion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://substack-post-media.s3.amazonaws.com/public/images/1050617f-6dc3-46d0-8dec-0d3981fd9605_2912x1632.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "33e277dfbecce901",
+   "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+   "titulo": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+   "fuente": "Interconnects",
+   "publicado": "2026-12-19T14:24:43+00:00",
+   "resumen": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "e6d959b1ae835dec",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "titulo": "Of course AI can’t make GTA VI",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-19T14:00:00+00:00",
+   "resumen": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+   "categoria": "opinion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "628588c4c4ef8887",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "titulo": "Our favorite Installer things of 2026",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-19T13:00:00+00:00",
+   "resumen": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
   {
    "id": "d7e1ba763c15f50e",
    "url": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -275,7 +345,7 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-19T09:49:29.408710+00:00",
+ "comprobado_en": "2026-12-19T15:45:21.529571+00:00",
  "pasadas": [
   {
    "hora": "2026-12-19T09:49:29.408710+00:00",
@@ -283,6 +353,14 @@
    "fuentes_fallidas": [
     "Import AI: HTTPError",
     "Hacker News - IA (150+ puntos): ConnectTimeout"
+   ]
+  },
+  {
+   "hora": "2026-12-19T15:45:21.529571+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError",
+    "Hacker News - IA (150+ puntos): ReadTimeout"
    ]
   }
  ]
