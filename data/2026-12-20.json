@@ -1,0 +1,129 @@
+{
+ "generado_en": "2026-12-20T09:52:38.075259+00:00",
+ "modo": "normal",
+ "fuentes_fallidas": [],
+ "candidatos": 8,
+ "destacados": 5,
+ "items": [
+  {
+   "id": "0aef20c228a3368a",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "titulo": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-19T23:56:01+00:00",
+   "resumen": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "a064e7997338f178",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "titulo": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-19T20:05:57+00:00",
+   "resumen": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "c44dcadb7c63786b",
+   "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+   "titulo": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-20T06:17:58+00:00",
+   "resumen": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost .",
+   "categoria": "investigacion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-2-scaled.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "3a6f364700794d73",
+   "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+   "titulo": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-19T18:34:00+00:00",
+   "resumen": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost .",
+   "categoria": "modelos",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/25b6.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "bbc5bb7a87e2b81a",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "titulo": "Quoting Maciej Cegłowski",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-19T21:53:24+00:00",
+   "resumen": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sou",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "23904829fbf7a2e6",
+   "url": "https://dumpclaude.com/",
+   "titulo": "Cancel Claude and Keep AI Research Open",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2026-12-19T21:29:21+00:00",
+   "resumen": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 260 # Comments: 62",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "ec58ed4a7e9cc211",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "titulo": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-19T20:43:28+00:00",
+   "resumen": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "categoria": "industria",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "f06dbd23f18916e1",
+   "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+   "titulo": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-19T19:11:05+00:00",
+   "resumen": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
+   "categoria": "investigacion",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-89d8fbd6.png",
+   "texto_disponible": false,
+   "sin_fecha": false
+  }
+ ],
+ "comprobado_en": "2026-12-20T09:52:38.075259+00:00",
+ "pasadas": [
+  {
+   "hora": "2026-12-20T09:52:38.075259+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": []
+  }
+ ]
+}
