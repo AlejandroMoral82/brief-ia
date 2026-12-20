@@ -1,10 +1,41 @@
 {
- "generado_en": "2026-12-20T09:52:38.075259+00:00",
+ "generado_en": "2026-12-20T16:00:57.421866+00:00",
  "modo": "normal",
- "fuentes_fallidas": [],
- "candidatos": 8,
- "destacados": 5,
+ "fuentes_fallidas": [
+  "Import AI: HTTPError",
+  "Hacker News - IA (150+ puntos): HTTPError"
+ ],
+ "candidatos": 10,
+ "destacados": 7,
  "items": [
+  {
+   "id": "888e8a64d740172c",
+   "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+   "titulo": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-20T15:20:41+00:00",
+   "resumen": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra (1.91.0, Apache 2.0 core) is the […] The post Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra appeared first on MarkTechPost .",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-3-scaled.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "c42d35410246bad7",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "titulo": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-20T11:59:15+00:00",
+   "resumen": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+   "categoria": "modelos",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
   {
    "id": "0aef20c228a3368a",
    "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
@@ -118,12 +149,20 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-20T09:52:38.075259+00:00",
+ "comprobado_en": "2026-12-20T16:00:57.421866+00:00",
  "pasadas": [
   {
    "hora": "2026-12-20T09:52:38.075259+00:00",
    "modo": "normal",
    "fuentes_fallidas": []
+  },
+  {
+   "hora": "2026-12-20T16:00:57.421866+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError",
+    "Hacker News - IA (150+ puntos): HTTPError"
+   ]
   }
  ]
 }
