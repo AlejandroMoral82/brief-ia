@@ -1,12 +1,136 @@
 {
- "generado_en": "2026-12-22T10:57:18.775890+00:00",
+ "generado_en": "2026-12-22T17:54:40.003162+00:00",
  "modo": "normal",
- "fuentes_fallidas": [
-  "Import AI: HTTPError"
- ],
- "candidatos": 15,
- "destacados": 10,
+ "fuentes_fallidas": [],
+ "candidatos": 24,
+ "destacados": 15,
  "items": [
+  {
+   "id": "8100670d07e30f71",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "titulo": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-22T16:41:50+00:00",
+   "resumen": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "4f1781f0ccba0930",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "titulo": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-22T13:27:18+00:00",
+   "resumen": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "f3e7113f70edab9f",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "titulo": "Bringing real-time security oversight to AI agents",
+   "fuente": "Google DeepMind Blog",
+   "publicado": "2026-12-22T14:02:46+00:00",
+   "resumen": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "categoria": "investigacion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "5ac4b853eee3b163",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "titulo": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2026-12-22T15:58:09+00:00",
+   "resumen": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 444 # Comments: 100",
+   "categoria": "modelos",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "d06ce4079344a29f",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "titulo": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-22T15:45:15+00:00",
+   "resumen": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "bb5b5535dff82203",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "titulo": "Are we in the middle of the next crypto war?",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-22T15:00:00+00:00",
+   "resumen": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "5ea2b5edf09cf9a6",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "titulo": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-22T13:33:18+00:00",
+   "resumen": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "categoria": "industria",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "e910a601dff810ae",
+   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "titulo": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "fuente": "Ars Technica AI",
+   "publicado": "2026-12-22T17:20:26+00:00",
+   "resumen": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+   "categoria": "industria",
+   "posicion": 4,
+   "destacado": false,
+   "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "28d968d7b7b008c0",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "titulo": "Opening an OpenAI Office in Canada",
+   "fuente": "OpenAI News",
+   "publicado": "2026-12-22T00:00:00+00:00",
+   "resumen": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "categoria": "industria",
+   "posicion": 5,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
   {
    "id": "ea13722bb6763dac",
    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
@@ -218,7 +342,7 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-22T10:57:18.775890+00:00",
+ "comprobado_en": "2026-12-22T17:54:40.003162+00:00",
  "pasadas": [
   {
    "hora": "2026-12-22T10:57:18.775890+00:00",
@@ -226,6 +350,11 @@
    "fuentes_fallidas": [
     "Import AI: HTTPError"
    ]
+  },
+  {
+   "hora": "2026-12-22T17:54:40.003162+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": []
   }
  ]
 }
