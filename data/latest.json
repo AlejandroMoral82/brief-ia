@@ -1,12 +1,96 @@
 {
- "generado_en": "2026-12-24T11:07:31.081661+00:00",
+ "generado_en": "2026-12-24T17:36:42.812275+00:00",
  "modo": "normal",
  "fuentes_fallidas": [
   "Import AI: HTTPError"
  ],
- "candidatos": 12,
- "destacados": 9,
+ "candidatos": 18,
+ "destacados": 14,
  "items": [
+  {
+   "id": "2d5eb7c50d8ac58e",
+   "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+   "titulo": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-24T13:59:18+00:00",
+   "resumen": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost .",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-3-1-scaled.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "ff1d0d2ea57e6394",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "titulo": "Popular to-do app Things now works with ChatGPT and Claude",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-24T15:00:00+00:00",
+   "resumen": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "categoria": "herramientas",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "d259095bd86aa2f9",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "titulo": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2026-12-24T11:33:09+00:00",
+   "resumen": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 759 # Comments: 458",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "ec3aab4dd015bcde",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "titulo": "The night sky is not your server farm",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-24T12:00:00+00:00",
+   "resumen": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "221d5fba85d45453",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "titulo": "Why tech made us feel insane this year",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-24T16:01:28+00:00",
+   "resumen": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "categoria": "opinion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "ef080b5efb9135a8",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "titulo": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-24T13:08:03+00:00",
+   "resumen": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
   {
    "id": "3ac06279d1eff6a1",
    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
@@ -176,10 +260,17 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-24T11:07:31.081661+00:00",
+ "comprobado_en": "2026-12-24T17:36:42.812275+00:00",
  "pasadas": [
   {
    "hora": "2026-12-24T11:07:31.081661+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  },
+  {
+   "hora": "2026-12-24T17:36:42.812275+00:00",
    "modo": "normal",
    "fuentes_fallidas": [
     "Import AI: HTTPError"
