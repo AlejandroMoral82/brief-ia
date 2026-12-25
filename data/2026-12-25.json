@@ -1,0 +1,77 @@
+{
+ "generado_en": "2026-12-25T11:16:59.093270+00:00",
+ "modo": "normal",
+ "fuentes_fallidas": [
+  "Import AI: HTTPError"
+ ],
+ "candidatos": 4,
+ "destacados": 4,
+ "items": [
+  {
+   "id": "bc6e3fc9b9f61b39",
+   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "titulo": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-24T22:58:15+00:00",
+   "resumen": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , b",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "dd87d41dc2fa5cdd",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "titulo": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-24T18:00:00+00:00",
+   "resumen": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "ba4045c1a8db667f",
+   "url": "https://latent.space/p/greptile/",
+   "titulo": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "fuente": "Latent Space",
+   "publicado": "2026-12-24T19:22:22+00:00",
+   "resumen": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://i.ytimg.com/vi/-qR0XiuQCDo/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "c556a47a1de8ae24",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "titulo": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-24T22:32:42+00:00",
+   "resumen": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "categoria": "opinion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+   "texto_disponible": true,
+   "sin_fecha": false
+  }
+ ],
+ "comprobado_en": "2026-12-25T11:16:59.093270+00:00",
+ "pasadas": [
+  {
+   "hora": "2026-12-25T11:16:59.093270+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  }
+ ]
+}
