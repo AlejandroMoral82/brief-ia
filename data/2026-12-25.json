@@ -1,12 +1,54 @@
 {
- "generado_en": "2026-12-25T11:16:59.093270+00:00",
+ "generado_en": "2026-12-25T17:33:47.530868+00:00",
  "modo": "normal",
  "fuentes_fallidas": [
   "Import AI: HTTPError"
  ],
- "candidatos": 4,
- "destacados": 4,
+ "candidatos": 7,
+ "destacados": 7,
  "items": [
+  {
+   "id": "c8c84f9757f21c9e",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "titulo": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-25T11:31:54+00:00",
+   "resumen": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "d383c390fcb42366",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "titulo": "Pelican brass band Christmas carols",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-25T15:45:33+00:00",
+   "resumen": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+   "categoria": "modelos",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://static.simonwillison.net/static/2026/pelican-carols.webp",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "c1091c55604d60f6",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "titulo": "Jensen Huang and the dark side of the founder myth",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-25T12:00:00+00:00",
+   "resumen": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
   {
    "id": "bc6e3fc9b9f61b39",
    "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
@@ -64,10 +106,17 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-25T11:16:59.093270+00:00",
+ "comprobado_en": "2026-12-25T17:33:47.530868+00:00",
  "pasadas": [
   {
    "hora": "2026-12-25T11:16:59.093270+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  },
+  {
+   "hora": "2026-12-25T17:33:47.530868+00:00",
    "modo": "normal",
    "fuentes_fallidas": [
     "Import AI: HTTPError"
