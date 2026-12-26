@@ -1,10 +1,27 @@
 {
- "generado_en": "2026-12-26T10:47:01.180970+00:00",
+ "generado_en": "2026-12-26T16:48:18.422074+00:00",
  "modo": "normal",
- "fuentes_fallidas": [],
- "candidatos": 2,
- "destacados": 2,
+ "fuentes_fallidas": [
+  "Import AI: HTTPError",
+  "Hacker News - IA (150+ puntos): ConnectTimeout"
+ ],
+ "candidatos": 3,
+ "destacados": 3,
  "items": [
+  {
+   "id": "fa26d50002c18908",
+   "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+   "titulo": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-26T11:16:24+00:00",
+   "resumen": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost .",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/ai-technologies-2026-01-decision-models.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
   {
    "id": "a8120882957d1798",
    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -34,12 +51,20 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-26T10:47:01.180970+00:00",
+ "comprobado_en": "2026-12-26T16:48:18.422074+00:00",
  "pasadas": [
   {
    "hora": "2026-12-26T10:47:01.180970+00:00",
    "modo": "normal",
    "fuentes_fallidas": []
+  },
+  {
+   "hora": "2026-12-26T16:48:18.422074+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError",
+    "Hacker News - IA (150+ puntos): ConnectTimeout"
+   ]
   }
  ]
 }
