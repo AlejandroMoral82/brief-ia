@@ -1,0 +1,45 @@
+{
+ "generado_en": "2026-12-26T10:47:01.180970+00:00",
+ "modo": "normal",
+ "fuentes_fallidas": [],
+ "candidatos": 2,
+ "destacados": 2,
+ "items": [
+  {
+   "id": "a8120882957d1798",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "titulo": "2026 was the year AI pace-quitting became a thing",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-25T23:25:29+00:00",
+   "resumen": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "12f54352f7717f8f",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "titulo": "Quoting Sholto Douglas, Anthropic",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-26T05:10:47+00:00",
+   "resumen": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in respon",
+   "categoria": "modelos",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "",
+   "texto_disponible": true,
+   "sin_fecha": false
+  }
+ ],
+ "comprobado_en": "2026-12-26T10:47:01.180970+00:00",
+ "pasadas": [
+  {
+   "hora": "2026-12-26T10:47:01.180970+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": []
+  }
+ ]
+}
