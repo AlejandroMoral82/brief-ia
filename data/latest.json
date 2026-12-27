@@ -1,69 +1,132 @@
 {
- "generado_en": "2026-12-26T16:48:18.422074+00:00",
- "modo": "normal",
+ "generado_en": "2026-12-27T10:55:07.108126+00:00",
+ "modo": "degradado",
  "fuentes_fallidas": [
-  "Import AI: HTTPError",
-  "Hacker News - IA (150+ puntos): ConnectTimeout"
+  "Import AI: HTTPError"
  ],
- "candidatos": 3,
- "destacados": 3,
+ "candidatos": 8,
+ "destacados": 8,
  "items": [
   {
-   "id": "fa26d50002c18908",
-   "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
-   "titulo": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+   "id": "b0857e0a92f90845",
+   "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+   "titulo": "Meet Superintelligence 1: A 72.9M Reasoning Model",
    "fuente": "MarkTechPost",
-   "publicado": "2026-12-26T11:16:24+00:00",
-   "resumen": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost .",
-   "categoria": "opinion",
-   "posicion": 1,
-   "destacado": true,
-   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/ai-technologies-2026-01-decision-models.png",
-   "texto_disponible": true,
-   "sin_fecha": false
-  },
-  {
-   "id": "a8120882957d1798",
-   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "titulo": "2026 was the year AI pace-quitting became a thing",
-   "fuente": "TechCrunch AI",
-   "publicado": "2026-12-25T23:25:29+00:00",
-   "resumen": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "publicado": "2026-12-27T10:47:20+00:00",
+   "resumen": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers. The post Meet Superintelligence 1: A 72.9M Reasoning Model appeared first on MarkTechPost .",
    "categoria": "industria",
    "posicion": 1,
    "destacado": true,
-   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+   "imagen": "https://www.youtube.com/embed/b4HmgSu-SDM",
    "texto_disponible": true,
    "sin_fecha": false
   },
   {
-   "id": "12f54352f7717f8f",
-   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-   "titulo": "Quoting Sholto Douglas, Anthropic",
-   "fuente": "Simon Willison",
-   "publicado": "2026-12-26T05:10:47+00:00",
-   "resumen": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in respon",
-   "categoria": "modelos",
-   "posicion": 1,
+   "id": "cf5dea56fd344387",
+   "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+   "titulo": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-27T06:28:19+00:00",
+   "resumen": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each. The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost .",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-99288-2-scaled.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "2b1e9dcd60c5c9c0",
+   "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+   "titulo": "Meet Orion: A New Superhuman Optimization Software",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-27T05:43:54+00:00",
+   "resumen": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost .",
+   "categoria": "industria",
+   "posicion": 3,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-99288-1-scaled.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "dface7d065af9b54",
+   "url": "https://latent.space/p/goodfire-2/",
+   "titulo": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "fuente": "Latent Space",
+   "publicado": "2026-12-26T23:44:20+00:00",
+   "resumen": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+   "categoria": "industria",
+   "posicion": 4,
+   "destacado": true,
+   "imagen": "https://i.ytimg.com/vi/ftEec0Ein6E/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "1088c21ad7967c5b",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "titulo": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-26T21:30:32+00:00",
+   "resumen": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "categoria": "industria",
+   "posicion": 5,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "a2c63a5590a1aa25",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "titulo": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-26T18:25:12+00:00",
+   "resumen": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "categoria": "industria",
+   "posicion": 6,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "cba9a4f4f7ff15f1",
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "titulo": "Ask HN: How are you hoping to build a business in the AI era?",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2026-12-26T17:23:59+00:00",
+   "resumen": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 192 # Comments: 272",
+   "categoria": "industria",
+   "posicion": 7,
    "destacado": true,
    "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "a9af9ae6594c0b33",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "titulo": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2026-12-26T16:19:19+00:00",
+   "resumen": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1051 # Comments: 406",
+   "categoria": "industria",
+   "posicion": 8,
+   "destacado": true,
+   "imagen": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
    "texto_disponible": true,
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-26T16:48:18.422074+00:00",
+ "comprobado_en": "2026-12-27T10:55:07.108126+00:00",
  "pasadas": [
   {
-   "hora": "2026-12-26T10:47:01.180970+00:00",
-   "modo": "normal",
-   "fuentes_fallidas": []
-  },
-  {
-   "hora": "2026-12-26T16:48:18.422074+00:00",
-   "modo": "normal",
+   "hora": "2026-12-27T10:55:07.108126+00:00",
+   "modo": "degradado",
    "fuentes_fallidas": [
-    "Import AI: HTTPError",
-    "Hacker News - IA (150+ puntos): ConnectTimeout"
+    "Import AI: HTTPError"
    ]
   }
  ]
