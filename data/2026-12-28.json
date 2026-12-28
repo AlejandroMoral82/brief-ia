@@ -1,10 +1,124 @@
 {
- "generado_en": "2026-12-28T12:45:00.454484+00:00",
- "modo": "normal",
- "fuentes_fallidas": [],
- "candidatos": 10,
- "destacados": 6,
+ "generado_en": "2026-12-28T21:25:34.251994+00:00",
+ "modo": "degradado",
+ "fuentes_fallidas": [
+  "Import AI: HTTPError"
+ ],
+ "candidatos": 18,
+ "destacados": 14,
  "items": [
+  {
+   "id": "c7432ebaf23457e8",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "titulo": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-28T20:33:01+00:00",
+   "resumen": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "aea31ecc2c9ae7f2",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+   "titulo": "What Is MCP? How It Works, What It Costs and Where It Fails",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-28T16:51:35+00:00",
+   "resumen": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "15b7a4e9afcab762",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "titulo": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-28T15:13:10+00:00",
+   "resumen": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+   "categoria": "industria",
+   "posicion": 3,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "a0ae909045158d93",
+   "url": "https://latent.space/p/ai-media-2026/",
+   "titulo": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+   "fuente": "Latent Space",
+   "publicado": "2026-12-28T15:00:00+00:00",
+   "resumen": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+   "categoria": "industria",
+   "posicion": 4,
+   "destacado": true,
+   "imagen": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/6bf1c04c-84a7-46e5-b024-ebbe787e738e/AI_media_feature_image.png?t=1798036267",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "535832d7115bdf52",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "titulo": "2026 was the year that AI changed security forever",
+   "fuente": "Ars Technica AI",
+   "publicado": "2026-12-28T13:00:38+00:00",
+   "resumen": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "categoria": "industria",
+   "posicion": 5,
+   "destacado": true,
+   "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "a996544897333d40",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "titulo": "I’m ready to hand my inbox over to AI",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-28T13:00:00+00:00",
+   "resumen": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+   "categoria": "industria",
+   "posicion": 6,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "fc4b1a397af4aafa",
+   "url": "https://somebodygpt.com/",
+   "titulo": "SomebodyGPT – Humans Replace AI",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2026-12-28T12:39:41+00:00",
+   "resumen": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 360 # Comments: 168",
+   "categoria": "industria",
+   "posicion": 7,
+   "destacado": true,
+   "imagen": "https://somebodygpt.com/og.png?v=2",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "89a3a6fec92336ef",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "titulo": "Can a word-guessing game keep AI under control?",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-28T08:55:00+00:00",
+   "resumen": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "categoria": "industria",
+   "posicion": 8,
+   "destacado": true,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
   {
    "id": "ad0480fa3fb35ab5",
    "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
@@ -146,12 +260,19 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-28T12:45:00.454484+00:00",
+ "comprobado_en": "2026-12-28T21:25:34.251994+00:00",
  "pasadas": [
   {
    "hora": "2026-12-28T12:45:00.454484+00:00",
    "modo": "normal",
    "fuentes_fallidas": []
+  },
+  {
+   "hora": "2026-12-28T21:25:34.251994+00:00",
+   "modo": "degradado",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
   }
  ]
 }
