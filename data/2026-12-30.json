@@ -1,12 +1,82 @@
 {
- "generado_en": "2026-12-30T11:29:21.130949+00:00",
+ "generado_en": "2026-12-30T18:21:03.249717+00:00",
  "modo": "normal",
  "fuentes_fallidas": [
   "Import AI: HTTPError"
  ],
- "candidatos": 14,
- "destacados": 7,
+ "candidatos": 19,
+ "destacados": 11,
  "items": [
+  {
+   "id": "d790ec403df2c2ce",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "titulo": "How to get the AI pop-ups in your Google Docs to go away",
+   "fuente": "TechCrunch AI",
+   "publicado": "2026-12-30T15:27:00+00:00",
+   "resumen": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "cbb9f8e25f6fdb74",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "titulo": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-30T14:28:47+00:00",
+   "resumen": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "03a6920f747cbb6f",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "titulo": "Quoting Helen Toner",
+   "fuente": "Simon Willison",
+   "publicado": "2026-12-30T12:44:22+00:00",
+   "resumen": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "8914a7e818718d3d",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "titulo": "The year AI hacked it all",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-30T12:00:00+00:00",
+   "resumen": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+   "categoria": "opinion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "14b2d5809146cac6",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "titulo": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-30T13:00:00+00:00",
+   "resumen": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
   {
    "id": "e9d681eb1bf82e2d",
    "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
@@ -204,10 +274,17 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-30T11:29:21.130949+00:00",
+ "comprobado_en": "2026-12-30T18:21:03.249717+00:00",
  "pasadas": [
   {
    "hora": "2026-12-30T11:29:21.130949+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  },
+  {
+   "hora": "2026-12-30T18:21:03.249717+00:00",
    "modo": "normal",
    "fuentes_fallidas": [
     "Import AI: HTTPError"
