@@ -1,12 +1,68 @@
 {
- "generado_en": "2026-12-31T11:51:23.124040+00:00",
+ "generado_en": "2026-12-31T18:33:22.426549+00:00",
  "modo": "normal",
  "fuentes_fallidas": [
   "Import AI: HTTPError"
  ],
- "candidatos": 9,
- "destacados": 5,
+ "candidatos": 13,
+ "destacados": 8,
  "items": [
+  {
+   "id": "5217b11db7ee8e25",
+   "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+   "titulo": "California outlaws free AI tools that won't tag your pictures",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2026-12-31T08:00:01+00:00",
+   "resumen": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 176 # Comments: 93",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://media.reclaimthenet.org/images/2026/12/0AnYwyU09jLl.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "12ae03b2b92a112a",
+   "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+   "titulo": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-31T17:58:14+00:00",
+   "resumen": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. The post CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ appeared first on MarkTechPost .",
+   "categoria": "investigacion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.youtube.com/embed/Kzend4JQKIk",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "ea2319d768610080",
+   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "titulo": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+   "fuente": "Sebastian Raschka",
+   "publicado": "2026-12-31T12:06:14+00:00",
+   "resumen": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://substack-post-media.s3.amazonaws.com/public/images/3ed36145-38c6-40cd-8a1f-2c0eb2715bd5_2912x1632.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "c6effd7a310eec97",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "titulo": "2026’s biggest power play",
+   "fuente": "The Verge AI",
+   "publicado": "2026-12-31T12:00:00+00:00",
+   "resumen": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
   {
    "id": "54706946f51d34a9",
    "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
@@ -134,10 +190,17 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-31T11:51:23.124040+00:00",
+ "comprobado_en": "2026-12-31T18:33:22.426549+00:00",
  "pasadas": [
   {
    "hora": "2026-12-31T11:51:23.124040+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  },
+  {
+   "hora": "2026-12-31T18:33:22.426549+00:00",
    "modo": "normal",
    "fuentes_fallidas": [
     "Import AI: HTTPError"
