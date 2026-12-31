@@ -1,0 +1,147 @@
+{
+ "generado_en": "2026-12-31T11:51:23.124040+00:00",
+ "modo": "normal",
+ "fuentes_fallidas": [
+  "Import AI: HTTPError"
+ ],
+ "candidatos": 9,
+ "destacados": 5,
+ "items": [
+  {
+   "id": "54706946f51d34a9",
+   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "titulo": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "fuente": "Latent Space",
+   "publicado": "2026-12-30T22:45:31+00:00",
+   "resumen": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://i.ytimg.com/vi/RlczppXDDs8/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "7ac4dc65714db5a0",
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "titulo": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-31T08:32:43+00:00",
+   "resumen": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on MarkTechPost .",
+   "categoria": "modelos",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.youtube.com/embed/dldqwevCLcc",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "cbb13dcdb247581b",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "titulo": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+   "fuente": "Latent Space",
+   "publicado": "2026-12-31T06:33:49+00:00",
+   "resumen": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+   "categoria": "modelos",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://latent.space/og/card/post/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/cea614c29070c45c73d70abf3b05ba65db972ad7a6cfaeba514dae5757f6b6cb.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "6dc264716b43c599",
+   "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+   "titulo": "AI in 2027: What to Expect, and How We Got Here From 2020",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-31T10:33:17+00:00",
+   "resumen": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust. The post AI in 2027: What to Expect, and How We Got Here From 2020 appeared first on MarkTechPost .",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/ai-in-2027-v2-01-timeline.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "8732c0572849e58e",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "titulo": "Nobody asked for this AI future",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2026-12-30T20:14:05+00:00",
+   "resumen": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 192 # Comments: 210",
+   "categoria": "opinion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "00784b501b576106",
+   "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+   "titulo": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-30T22:40:23+00:00",
+   "resumen": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st. The post 15 Best Agent Harnesses Compared: Same Model, Different Bill appeared first on MarkTechPost .",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": false,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2026/12/best-agent-harnesses-01-ranking.png",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "89cf52738a1b97f9",
+   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+   "titulo": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+   "fuente": "MarkTechPost",
+   "publicado": "2026-12-30T18:15:29+00:00",
+   "resumen": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost .",
+   "categoria": "herramientas",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "e8489d1ec8dbeebb",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "titulo": "SpaceX used Anthropic AI to train Grok",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2026-12-30T18:09:34+00:00",
+   "resumen": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 530 # Comments: 427",
+   "categoria": "industria",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "25f6a5942fc59a2a",
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "titulo": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2026-12-31T09:16:33+00:00",
+   "resumen": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 161 # Comments: 110",
+   "categoria": "industria",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  }
+ ],
+ "comprobado_en": "2026-12-31T11:51:23.124040+00:00",
+ "pasadas": [
+  {
+   "hora": "2026-12-31T11:51:23.124040+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  }
+ ]
+}
