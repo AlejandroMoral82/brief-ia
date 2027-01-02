@@ -1,0 +1,119 @@
+{
+ "generado_en": "2027-01-02T11:01:40.329767+00:00",
+ "modo": "normal",
+ "fuentes_fallidas": [
+  "Import AI: HTTPError"
+ ],
+ "candidatos": 7,
+ "destacados": 5,
+ "items": [
+  {
+   "id": "0cd76b46ab14c540",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "titulo": "Ask HN: What tools are you using to avoid AI lock in?",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2027-01-01T14:12:19+00:00",
+   "resumen": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of ",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "51d23a277cd237a0",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "titulo": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "fuente": "The Verge AI",
+   "publicado": "2027-01-01T21:08:31+00:00",
+   "resumen": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+   "categoria": "industria",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "16424d3f7c685a39",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "titulo": "Detecting speech without AI in just 18 KiB of C",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2027-01-01T20:54:03+00:00",
+   "resumen": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 240 # Comments: 45",
+   "categoria": "investigacion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "e95e6495008e725c",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "titulo": "2026 in LLMs: The year of tools in a loop",
+   "fuente": "Simon Willison",
+   "publicado": "2027-01-01T23:58:18+00:00",
+   "resumen": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt",
+   "categoria": "opinion",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "f0a85c1f0d09ad2c",
+   "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+   "titulo": "No more trivial problems",
+   "fuente": "Simon Willison",
+   "publicado": "2027-01-02T09:01:52+00:00",
+   "resumen": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+   "categoria": "opinion",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "83307abb14b368f8",
+   "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+   "titulo": "My AI Predictions for 2027",
+   "fuente": "Sebastian Raschka",
+   "publicado": "2027-01-02T05:12:57+00:00",
+   "resumen": "Happy New Year!",
+   "categoria": "opinion",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "a4b09ac8ea2bbe8e",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "titulo": "Ask HN: What career will you switch to when AI replaces developers?",
+   "fuente": "Hacker News - IA (150+ puntos)",
+   "publicado": "2027-01-01T13:04:49+00:00",
+   "resumen": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 561 # Comments: 1098",
+   "categoria": "opinion",
+   "posicion": 4,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  }
+ ],
+ "comprobado_en": "2027-01-02T11:01:40.329767+00:00",
+ "pasadas": [
+  {
+   "hora": "2027-01-02T11:01:40.329767+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  }
+ ]
+}
