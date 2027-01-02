@@ -1,12 +1,40 @@
 {
- "generado_en": "2027-01-02T11:01:40.329767+00:00",
+ "generado_en": "2027-01-02T17:19:28.502336+00:00",
  "modo": "normal",
  "fuentes_fallidas": [
   "Import AI: HTTPError"
  ],
- "candidatos": 7,
- "destacados": 5,
+ "candidatos": 9,
+ "destacados": 7,
  "items": [
+  {
+   "id": "1142d0c88fcd6230",
+   "url": "https://www.marktechpost.com/2027/01/02/best-real-time-speech-translation-apis/",
+   "titulo": "Best Real-Time Speech Translation APIs in 2027, Ranked",
+   "fuente": "MarkTechPost",
+   "publicado": "2027-01-02T15:18:48+00:00",
+   "resumen": "We rank 8 real-time speech translation APIs, including Gemini 4, Qwen3.8, Azure and OpenAI, on price per audio hour, latency and languages, and note who ran each accuracy test. The post Best Real-Time Speech Translation APIs in 2027, Ranked appeared first on MarkTechPost .",
+   "categoria": "herramientas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.marktechpost.com/wp-content/uploads/2027/01/best-real-time-speech-translation-apis-2027.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "2df303f9e03cf8e8",
+   "url": "https://www.marktechpost.com/2027/01/02/spacexsi-grok-5-beta-release/",
+   "titulo": "SpaceXSI Releases Grok 5 Beta: 1.8T Looped Model at $2/$6 per 1M",
+   "fuente": "MarkTechPost",
+   "publicado": "2027-01-02T14:47:06+00:00",
+   "resumen": "SpaceXSI released Grok 5 Beta, a 1.8T-parameter looped transformer for coding and knowledge work. It scores 60 on the Artificial Analysis Intelligence Index and lists at $2 input and $6 output per 1M tokens. The post SpaceXSI Releases Grok 5 Beta: 1.8T Looped Model at $2/$6 per 1M appeared first on MarkTechPost .",
+   "categoria": "modelos",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.youtube.com/embed/nT6pj9N2AcM",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
   {
    "id": "0cd76b46ab14c540",
    "url": "https://news.ycombinator.com/item?id=51147014",
@@ -106,10 +134,17 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2027-01-02T11:01:40.329767+00:00",
+ "comprobado_en": "2027-01-02T17:19:28.502336+00:00",
  "pasadas": [
   {
    "hora": "2027-01-02T11:01:40.329767+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Import AI: HTTPError"
+   ]
+  },
+  {
+   "hora": "2027-01-02T17:19:28.502336+00:00",
    "modo": "normal",
    "fuentes_fallidas": [
     "Import AI: HTTPError"
